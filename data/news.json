@@ -1,6 +1,15 @@
 {
-  "retrieved_at": "2026-11-30 01:58 UTC",
+  "retrieved_at": "2026-11-30 11:45 UTC",
   "items": [
+    {
+      "id": "2f35b7c563f4ac8b3bc5",
+      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "source": "European Central Bank",
+      "published": "2026-11-30 10:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
     {
       "id": "f2e3018ce6bf1751a2f3",
       "title": "Boris Vujčić: Interview with Kurier",
@@ -187,15 +196,6 @@
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261116_1~11dd7f62af.en.html",
       "source": "European Central Bank",
       "published": "2026-11-16 13:00 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "e583d81e56c0577758ef",
-      "title": "Boris Vujčić: Risks and resilience in the euro area financial system",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-      "source": "European Central Bank",
-      "published": "2026-11-16 08:30 UTC",
       "priority": "normal",
       "topic": "経済・金融"
     },
