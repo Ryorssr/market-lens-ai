@@ -1,6 +1,24 @@
 {
-  "retrieved_at": "2026-12-01 02:24 UTC",
+  "retrieved_at": "2026-12-01 21:21 UTC",
   "items": [
+    {
+      "id": "bfb1b3e16a199eeed128",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-01 21:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
+    {
+      "id": "ced38aab47980a9fdb5d",
+      "title": "Piero Cipollone: Interview with The Banker",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "source": "European Central Bank",
+      "published": "2026-12-01 08:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
     {
       "id": "888c997f6f5aa1113268",
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
@@ -56,18 +74,18 @@
       "topic": "経済・金融"
     },
     {
-      "id": "ebcc18ee02d95aa3ed7f",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "id": "657383e9620afc1b422f",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
       "topic": "為替"
     },
     {
-      "id": "657383e9620afc1b422f",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "id": "ebcc18ee02d95aa3ed7f",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
@@ -191,15 +209,6 @@
       "topic": "金融システム"
     },
     {
-      "id": "2ce385fa09e1ffe47488",
-      "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-      "source": "European Central Bank",
-      "published": "2026-11-17 18:30 UTC",
-      "priority": "high",
-      "topic": "金利・中央銀行"
-    },
-    {
       "id": "537d1229e28dcb2912c5",
       "title": "Agencies extend comment period for proposed third-party risk management guidance",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
@@ -304,15 +313,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
       "source": "Federal Reserve",
       "published": "2026-10-08 20:30 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "08dfdbdaa9ce20cc125a",
-      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-10-07 18:00 UTC",
       "priority": "normal",
       "topic": "経済・金融"
     }
