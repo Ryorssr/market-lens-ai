@@ -1,6 +1,15 @@
 {
-  "retrieved_at": "2026-11-30 11:45 UTC",
+  "retrieved_at": "2026-12-01 02:24 UTC",
   "items": [
+    {
+      "id": "888c997f6f5aa1113268",
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+      "source": "European Central Bank",
+      "published": "2026-11-30 14:30 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
     {
       "id": "2f35b7c563f4ac8b3bc5",
       "title": "Piero Cipollone: Interview with The Asian Banker",
@@ -189,15 +198,6 @@
       "published": "2026-11-17 18:30 UTC",
       "priority": "high",
       "topic": "金利・中央銀行"
-    },
-    {
-      "id": "9ffc52ce7f21136fde69",
-      "title": "Frank Elderson: Smart supervision for small banks",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261116_1~11dd7f62af.en.html",
-      "source": "European Central Bank",
-      "published": "2026-11-16 13:00 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
     },
     {
       "id": "537d1229e28dcb2912c5",
