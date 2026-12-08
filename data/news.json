@@ -1,6 +1,15 @@
 {
-  "retrieved_at": "2026-12-08 03:35 UTC",
+  "retrieved_at": "2026-12-08 15:36 UTC",
   "items": [
+    {
+      "id": "7547f1ebafbfe7805bb3",
+      "title": "Philip R. Lane: Interview with Le Monde",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "source": "European Central Bank",
+      "published": "2026-12-08 07:30 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
     {
       "id": "f2cef3cdd1efe5a09058",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -162,15 +171,6 @@
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
       "topic": "為替"
-    },
-    {
-      "id": "c25d2e83149d7230d9cd",
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "source": "European Central Bank",
-      "published": "2026-11-25 17:30 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
     },
     {
       "id": "ee53adbaa022cb629b98",
