@@ -1,6 +1,15 @@
 {
-  "retrieved_at": "2026-12-11 12:04 UTC",
+  "retrieved_at": "2026-12-12 05:56 UTC",
   "items": [
+    {
+      "id": "0a82cc59f42bc87cd5be",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-11 16:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
     {
       "id": "9ce4ebd9066d7f81c2ed",
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -182,18 +191,18 @@
       "topic": "金利・中央銀行・金融政策"
     },
     {
-      "id": "657383e9620afc1b422f",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "id": "ebcc18ee02d95aa3ed7f",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
       "topic": "為替"
     },
     {
-      "id": "ebcc18ee02d95aa3ed7f",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "id": "657383e9620afc1b422f",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
@@ -306,15 +315,6 @@
       "published": "2026-10-29 20:30 UTC",
       "priority": "normal",
       "topic": "経済・金融"
-    },
-    {
-      "id": "a0c3e1be77e8b5a27f79",
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-10-28 18:00 UTC",
-      "priority": "normal",
-      "topic": "金融政策"
     }
   ],
   "sources": [
