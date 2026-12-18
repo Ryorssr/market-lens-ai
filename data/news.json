@@ -1,6 +1,15 @@
 {
-  "retrieved_at": "2026-12-18 09:45 UTC",
+  "retrieved_at": "2026-12-18 16:19 UTC",
   "items": [
+    {
+      "id": "b3c0dd7ff87b09e1e1ec",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "source": "European Central Bank",
+      "published": "2026-12-18 14:00 UTC",
+      "priority": "high",
+      "topic": "金利・中央銀行・金融政策"
+    },
     {
       "id": "1034956f8fa3a1d25278",
       "title": "ECB wage tracker at 2.7% in 2027",
@@ -196,15 +205,6 @@
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
       "source": "European Central Bank",
       "published": "2026-12-02 09:00 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "6b888ae6370638d343b4",
-      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "source": "European Central Bank",
-      "published": "2026-12-02 08:40 UTC",
       "priority": "normal",
       "topic": "経済・金融"
     },
