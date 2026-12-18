@@ -1,6 +1,15 @@
 {
-  "retrieved_at": "2026-12-18 02:26 UTC",
+  "retrieved_at": "2026-12-18 09:45 UTC",
   "items": [
+    {
+      "id": "1034956f8fa3a1d25278",
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "source": "European Central Bank",
+      "published": "2026-12-18 09:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
     {
       "id": "8180dba282188de88949",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -205,15 +214,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
       "source": "Federal Reserve",
       "published": "2026-12-01 21:00 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "ced38aab47980a9fdb5d",
-      "title": "Piero Cipollone: Interview with The Banker",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "source": "European Central Bank",
-      "published": "2026-12-01 08:00 UTC",
       "priority": "normal",
       "topic": "経済・金融"
     },
