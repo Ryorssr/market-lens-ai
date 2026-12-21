@@ -1,6 +1,33 @@
 {
-  "retrieved_at": "2026-12-21 09:10 UTC",
+  "retrieved_at": "2026-12-21 19:07 UTC",
   "items": [
+    {
+      "id": "db2f9ecb793ed233284f",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "source": "European Central Bank",
+      "published": "2026-12-21 11:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
+    {
+      "id": "f5a2e9e44257ddfa2208",
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "source": "European Central Bank",
+      "published": "2026-12-21 11:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
+    {
+      "id": "8c35ab384cf793a4cd2f",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "source": "European Central Bank",
+      "published": "2026-12-21 00:00 UTC",
+      "priority": "high",
+      "topic": "金利・中央銀行"
+    },
     {
       "id": "b3c0dd7ff87b09e1e1ec",
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -178,33 +205,6 @@
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
       "source": "European Central Bank",
       "published": "2026-12-02 17:30 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "01a5c416ba7047a46d09",
-      "title": "Philip R. Lane: Interview with Die Zeit",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "source": "European Central Bank",
-      "published": "2026-12-02 16:00 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "5070fbb0b4ec61139297",
-      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-      "source": "European Central Bank",
-      "published": "2026-12-02 15:00 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "ce3422f114bcc40bd061",
-      "title": "ECB publishes new digital euro progress report",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "source": "European Central Bank",
-      "published": "2026-12-02 09:00 UTC",
       "priority": "normal",
       "topic": "経済・金融"
     },
