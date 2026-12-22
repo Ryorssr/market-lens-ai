@@ -1,6 +1,15 @@
 {
-  "retrieved_at": "2026-12-21 19:07 UTC",
+  "retrieved_at": "2026-12-22 01:32 UTC",
   "items": [
+    {
+      "id": "74775371bbd92ef72bcd",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-21 21:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
     {
       "id": "db2f9ecb793ed233284f",
       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
@@ -218,18 +227,18 @@
       "topic": "経済・金融"
     },
     {
-      "id": "ebcc18ee02d95aa3ed7f",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "id": "657383e9620afc1b422f",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
       "topic": "為替"
     },
     {
-      "id": "657383e9620afc1b422f",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "id": "ebcc18ee02d95aa3ed7f",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
@@ -304,15 +313,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-12 17:45 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "e589a1e1c99ea10e62c2",
-      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-11-12 16:00 UTC",
       "priority": "normal",
       "topic": "経済・金融"
     }
