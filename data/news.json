@@ -1,6 +1,15 @@
 {
-  "retrieved_at": "2026-12-29 13:37 UTC",
+  "retrieved_at": "2026-12-29 21:16 UTC",
   "items": [
+    {
+      "id": "3bbc8e24ac684060857a",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-29 19:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
     {
       "id": "44e665a4bced68041be2",
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -227,18 +236,18 @@
       "topic": "経済・金融"
     },
     {
-      "id": "657383e9620afc1b422f",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "id": "ebcc18ee02d95aa3ed7f",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
       "topic": "為替"
     },
     {
-      "id": "ebcc18ee02d95aa3ed7f",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "id": "657383e9620afc1b422f",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
@@ -304,15 +313,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-12 18:30 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "87a784bdd6110f056713",
-      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-11-12 17:45 UTC",
       "priority": "normal",
       "topic": "経済・金融"
     }
