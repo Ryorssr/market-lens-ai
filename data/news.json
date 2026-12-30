@@ -1,6 +1,15 @@
 {
-  "retrieved_at": "2026-12-30 17:43 UTC",
+  "retrieved_at": "2026-12-30 23:42 UTC",
   "items": [
+    {
+      "id": "8fae97a2f64f62a70a87",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-30 19:00 UTC",
+      "priority": "normal",
+      "topic": "経済・金融"
+    },
     {
       "id": "3bbc8e24ac684060857a",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -236,18 +245,18 @@
       "topic": "経済・金融"
     },
     {
-      "id": "ebcc18ee02d95aa3ed7f",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "id": "657383e9620afc1b422f",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
       "topic": "為替"
     },
     {
-      "id": "657383e9620afc1b422f",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "id": "ebcc18ee02d95aa3ed7f",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Federal Reserve",
       "published": "2026-11-25 20:00 UTC",
       "priority": "high",
@@ -304,15 +313,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
       "source": "Federal Reserve",
       "published": "2026-11-13 21:15 UTC",
-      "priority": "normal",
-      "topic": "経済・金融"
-    },
-    {
-      "id": "1ee6867cdbb6f3c3818c",
-      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-11-12 18:30 UTC",
       "priority": "normal",
       "topic": "経済・金融"
     }
